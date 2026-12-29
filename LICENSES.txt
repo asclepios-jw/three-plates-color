@@ -14,6 +14,7 @@
    LC-DIG-prok-01512  종려나무 길  (Public domain; File:Alleia Hamerops composite.jpg)
    LC-DIG-prok-01746  사마르칸트의 사르트 여인  (Public domain; File:Sart woman. Samarkand-03900-03957v.jpg)
    LC-DIG-prok-01657  기대 누운 여인  (Public domain; File:Head study-02000-02056v.jpg)
+   LC-DIG-prok-00398  보로디노 역  (Public domain; File:Borodino Station prokc20398u.jpg)
 
 2. 화면 글꼴 (SIL Open Font License 1.1)
    fonts/Body-*.woff2: IBM Corp.의 한글 글꼴에서 쓰는 글자만 남기고 이름을 바꾼 것
