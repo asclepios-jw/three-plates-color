@@ -8,12 +8,12 @@
 </head>
 <body>
 <header><h1>흑백 세 장에 숨은 색</h1><p id="cap"><b id="name"></b><span id="where"></span></p></header>
-<section id="stage"><canvas id="view" role="img" aria-labelledby="name say"></canvas></section>
+<section id="stage"><canvas id="view" tabindex="0" role="img" aria-labelledby="name say" aria-describedby="keys"></canvas></section>
 <section id="ctl">
   <div id="slide"><label for="mix">흑백 세 장</label><input id="mix" type="range" min="0" max="1000" value="1000" aria-label="겹치기"><label for="mix">한 장의 색</label></div>
   <div id="btn"><button type="button" id="play">색이 피어나는 모습 보기</button><button type="button" id="flip" aria-pressed="false">세 장 번갈아 보기</button><button type="button" id="dust" aria-pressed="false">먼지 지우기</button><button type="button" id="white" aria-pressed="false">흰 곳 찍어 색 맞추기</button><button type="button" id="byhand" aria-pressed="false">손으로 맞춰 보기</button><button type="button" id="save">그림 저장</button></div>
   <div id="hand" hidden><div role="group" aria-label="움직일 장"><button type="button" data-p="0" aria-pressed="true">파랑 장</button><button type="button" data-p="1" aria-pressed="false">빨강 장</button></div><div role="group" aria-label="한 픽셀씩"><button type="button" data-d="-1,0" aria-label="왼쪽으로">←</button><button type="button" data-d="0,-1" aria-label="위로">↑</button><button type="button" data-d="0,1" aria-label="아래로">↓</button><button type="button" data-d="1,0" aria-label="오른쪽으로">→</button></div><button type="button" id="done">다 맞췄습니다</button></div>
-  <p id="say" role="status"></p>
+  <p id="say" role="status"></p><span id="keys" hidden>화살표로 볼 곳을 옮기고, 흰 곳을 찍을 때에는 엔터를 누릅니다</span>
   <div id="list" role="group" aria-label="사진 고르기"></div>
 </section>
 <main>
