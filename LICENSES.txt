@@ -1,0 +1,113 @@
+흑백 세 장에 숨은 색 - 가져다 쓴 것과 이용 조건
+
+1. 사진 (photos/)
+   미국 의회도서관 프로쿠딘고르스키 컬렉션(Library of Congress, Prints & Photographs Division, Prokudin-Gorskiĭ Collection)의 유리 원판 스캔.
+   세르게이 프로쿠딘고르스키(1863~1944)가 1905~1915년에 찍었다. 사진마다 위키미디어 공용의 파일 페이지에서 이용 조건을 확인했다(2026-12-30).
+   고친 것: 세 칸으로 자르고, 자동으로 맞추고, 테두리를 잘라 1,000픽셀로 줄이고, 칸마다 어두운 곳과 밝은 곳을 맞췄다.
+
+   LC-DIG-prok-01886  부하라의 에미르  (No restrictions; File:Emir of Bukhara. Bukhara LOC 9631442310.jpg)
+   LC-DIG-prok-01114  닐 스톨벤스키 수도원  (No restrictions; File:View of the monastery from Svetlitsa (Island, Saint Nil Stolbenskii Monastery, Lake Seliger) LOC 9628209941.jpg)
+   LC-DIG-prok-01043  시골 소녀들  (No restrictions; File:Peasant girls. (Russian Empire) LOC 9628210381.jpg)
+   LC-DIG-prok-01861  선생님과 유대인 아이들  (No restrictions; File:Group of Jewish children with a teacher. Samarkand LOC 9631439840.jpg)
+   LC-DIG-prok-01598  조지아 여인  (Public domain; File:Georgian women-03900-03968v.jpg)
+   LC-DIG-prok-01590  리카니 궁전의 모퉁이  (Public domain; File:Corner of the Likanskii palace. between 1905 and 1915.jpg)
+   LC-DIG-prok-01512  종려나무 길  (Public domain; File:Alleia Hamerops composite.jpg)
+   LC-DIG-prok-01746  사마르칸트의 사르트 여인  (Public domain; File:Sart woman. Samarkand-03900-03957v.jpg)
+   LC-DIG-prok-01657  기대 누운 여인  (Public domain; File:Head study-02000-02056v.jpg)
+
+2. 화면 글꼴 (SIL Open Font License 1.1)
+   fonts/Body-*.woff2: IBM Corp.의 한글 글꼴에서 쓰는 글자만 남기고 이름을 바꾼 것
+   Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+
+============================================================
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+PREAMBLE The goals of the Open Font License (OFL) are to stimulate
+worldwide development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to provide
+a free and open framework in which fonts may be shared and improved in
+partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves.
+The fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works.  The fonts and derivatives,
+however, cannot be released under any other type of license.  The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+ 
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such.
+This may include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components
+as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting ? in part or in whole ?
+any of the components of the Original Version, by changing formats or
+by porting the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical writer
+or other person who contributed to the Font Software.
+
+
+PERMISSION & CONDITIONS
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,in
+   Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+   redistributed and/or sold with any software, provided that each copy
+   contains the above copyright notice and this license. These can be
+   included either as stand-alone text files, human-readable headers or
+   in the appropriate machine-readable metadata fields within text or
+   binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+   Name(s) unless explicit written permission is granted by the
+   corresponding Copyright Holder. This restriction only applies to the
+   primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+   Software shall not be used to promote, endorse or advertise any
+   Modified Version, except to acknowledge the contribution(s) of the
+   Copyright Holder(s) and the Author(s) or with their explicit written
+   permission.
+
+5) The Font Software, modified or unmodified, in part or in whole, must
+   be distributed entirely under this license, and must not be distributed
+   under any other license. The requirement for fonts to remain under
+   this license does not apply to any document created using the Font
+   Software.
+
+
+ 
+TERMINATION
+This license becomes null and void if any of the above conditions are not met.
+
+ 
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.  IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
+DEALINGS IN THE FONT SOFTWARE.

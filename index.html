@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>흑백 세 장에 숨은 색</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>흑백 세 장에 숨은 색</h1><p id="cap"><b id="name"></b><span id="where"></span></p></header>
+<section id="stage"><canvas id="view" role="img" aria-labelledby="name say"></canvas></section>
+<section id="ctl">
+  <div id="slide"><label for="mix">흑백 세 장</label><input id="mix" type="range" min="0" max="1000" value="1000" aria-label="겹치기"><label for="mix">한 장의 색</label></div>
+  <div id="btn"><button type="button" id="play">색이 피어나는 모습 보기</button><button type="button" id="flip" aria-pressed="false">세 장 번갈아 보기</button></div>
+  <p id="say" role="status"></p>
+  <div id="list" role="group" aria-label="사진 고르기"></div>
+</section>
+<main>
+  <section id="lens"><h2>크게 들여다보기</h2><p>사진을 누르면 그곳을 세 필터와 색으로 나란히 보여 줍니다. 세 장은 차례로 찍었기 때문에, 그 사이에 움직인 것은 색이 어긋나 무지갯빛으로 번집니다.</p>
+    <div id="four"></div></section>
+  <section id="how"><h2>어떻게 색이 되나요</h2>
+    <p>세르게이 프로쿠딘고르스키는 긴 유리 원판 하나에 같은 장면을 세 번 찍었습니다. 위에서부터 파랑, 초록, 빨강 필터를 끼웠습니다. 흑백이지만 칸마다 그 색의 빛이 얼마나 들어왔는지가 남아 있어, 다시 그 색으로 비춰 겹치면 색이 돌아옵니다.</p>
+    <p>세 칸은 조금씩 어긋나 있습니다. 필터마다 밝기가 달라 밝기로는 맞출 수 없어서, 물건의 윤곽을 견주어 밀고 돌리고 늘여 맞췄습니다. 색은 칸마다 가장 어두운 곳과 밝은 곳만 맞췄고 따로 칠하지 않았습니다. 그래서 실제로 눈에 보였던 색과 똑같다고 할 수는 없습니다.</p>
+    <p id="src"></p></section>
+</main>
+<script src="photos.js"></script><script src="app.js"></script>
+</body>
+</html>
